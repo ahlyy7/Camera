@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/MainWindow">
+        <file>NrkFullscreen.svg</file>
+        <file>NrkFullscreenActive.svg</file>
+    </qresource>
+</RCC>
